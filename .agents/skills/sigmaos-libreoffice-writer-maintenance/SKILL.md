@@ -1,6 +1,6 @@
 ---
 name: sigmaos-libreoffice-writer-maintenance
-description: Maintain SigmaOS-libreoffice-writer (system): LibreOffice Writer document processor integration for SigmaOS
+description: "Maintain SigmaOS-libreoffice-writer (system): LibreOffice Writer document processor integration for SigmaOS"
 ---
 
 # SigmaOS-libreoffice-writer Maintenance & Parity Skill
